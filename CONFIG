@@ -1,0 +1,14 @@
+[GLOBAL]
+ROOT=\\BackupServer\BackupShare
+
+[Documents]
+SOURCE=\\ProductionServer\SharedData\Documents
+DESTINATION=DocumentsBackup
+PATTERN=*
+COMPRESS=0
+
+[ImportantFiles]
+SOURCE=\\ProductionServer\SharedData\SndRep.uni
+DESTINATION=ImportantFilesBackup
+PATTERN=*
+COMPRESS=1
