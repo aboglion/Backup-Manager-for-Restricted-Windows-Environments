@@ -151,7 +151,7 @@ ROOT=\\BackupServer\BackupShare
 Example:
 
 ```ini
-ROOT=\\ilnhv-fs01\File_transfer
+ROOT=\\someserver\File_transfer
 ```
 
 ---
